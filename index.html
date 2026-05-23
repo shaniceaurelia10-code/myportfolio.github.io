@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shanice's Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+<style>
+  html {
+  scroll-behavior: smooth;
+}
+
+section {
+  scroll-margin-top: 70px;
+}
+ body {
+    margin: 0px;
+    padding: 0px;
+    font-size: 16px;
+    font-family: Verdana;
+}
+.wrapper {
+    width: 1024;
+    margin: auto;
+    padding: 20px 50px 20px ;
+}
+
+nav {
+    background-color: #0A0D12;
+    color: #F9F7F7;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+/* menu */
+
+nav >.wrapper {
+    display: flex;
+    justify-content: space-between;
+    font-size: 20px;
+    align-items: center;
+    
+}
+
+.menu {
+    width: 50%;
+}
+
+.menu > ul {
+    display: flex;
+    list-style-type: none;
+    margin: 0px;
+    padding: 0px;
+    justify-content: flex-end;
+    gap: 35px;
+}
+.menu > ul > li > a {
+    text-decoration: none;
+    color:#F9F7F7;
+}
+
+
+.logo {
+    display: flex;
+    align-items: center;
+    margin-left: 60px;
+}
+.logo > img {
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+
+}
+
+
+/* Hero */
+
+header {
+    background: url("mikeynken.jpg");
+    height: 100vh;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+    font-family: Georgia;
+    letter-spacing: 5px;
+    text-shadow: 0 0 4px #000;
+}
+.header-opacity{
+    background-color: #0D1117;
+    width: 100%;
+    height:100%;
+    opacity: 0.7;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+.header-jumbotron {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+.header-jumbotron > h4 {
+    color: #F9F7F7;
+    font-size: 2rem;
+    margin: 0px;
+    padding: 0px;
+
+}
+
+.header-jumbotron > h5 {
+    color: #F9F7F7;
+    margin: 0px;
+    padding: 5px;
+    font-size: 3.5rem;
+    line-height: 4rem;
+    text-transform: uppercase;
+
+}
+
+.header-jumbotron > p {
+    padding: 5px;
+    margin: 0px 5px 20px 5px;
+    color: #F9F7F7;
+}
+
+a {
+    text-decoration: none;
+    color: #000;
+    text-shadow: none;
+}
+
+.button {
+    background-color: #112D4E;
+    padding: 5px 10px 5px 10px;
+    border-radius: 5px;
+    font-family: Georgia;
+}
+
+.button-xl {
+    font-size: 1.4 rem;
+    padding: 20px;
+
+}
+
+/*Abt Me*/
+
+#about-me {
+    background-color: #F0F4F8;
+    color: #000;
+}
+
+#about-me > .wrapper {
+    padding: 50px 0px 50px 0px;
+}
+
+#about-me > .wrapper > h4 {
+    text-align: center;
+    font-size: 2.8rem;
+    margin: 0px;
+    padding: 0px;
+    font-family: Georgia;
+}
+
+#about-me > .wrapper > p {
+    padding: 70px;
+    margin: 0px;
+    font-family: Verdana;
+    font-size: 1rem;
+    text-align: right;
+}
+
+#about-me > .wrapper > div {
+    display: flex;
+    width: 70%;
+    margin: auto;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#about-me > .wrapper > div > .foto {
+    width: 30%;
+    
+}
+
+#about-me > .wrapper > div > .foto > img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    
+}
+#about-me > .wrapper > div > .desc {
+    width: 65%;
+    padding: 20px;
+    margin: 10px;
+    background-color:#9aacd1;
+    border-radius: 10px;
+}
+#about-me > .wrapper > div > .desc > p {
+    margin: 0px 0px 10px 0px;
+    font-size: 1rem;
+    line-height: 1.9rem;
+}
+
+/*Achievements*/
+
+/* ===== ACHIEVEMENTS ===== */
+#achievements {
+  background-color: #0D1B2A;
+  color: white;
+}
+
+#achievements > .wrapper {
+  padding: 60px 50px;
+}
+
+#achievements > .wrapper > h3 {
+  text-align: center;
+  font-size: 2rem;
+  margin: 0 0 40px 0;
+  font-family: Georgia;
+}
+
+.achievements-grid {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.achievement-card {
+  background-color: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 12px;
+  padding: 30px 24px;
+  text-align: center;
+  width: 220px;
+  transition: transform 0.2s;
+}
+
+.achievement-card:hover {
+  transform: translateY(-5px);
+}
+
+.achievement-card .medal {
+  font-size: 3rem;
+}
+
+.achievement-card p {
+  font-size: 0.95rem;
+  margin: 12px 0 6px 0;
+  font-weight: bold;
+}
+
+.achievement-card small {
+  color: #aac4e8;
+  font-size: 0.8rem;
+}
+
+/* ===== SHARED CARD GRID ===== */
+.card-grid {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  background-color: white;
+  border-radius: 12px;
+  padding: 28px 24px;
+  text-align: center;
+  width: 200px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card-icon {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.card h5 {
+  margin: 0 0 6px 0;
+  font-size: 1rem;
+  font-family: Georgia;
+  color: #112D4E;
+}
+
+.card p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+/* ===== EXPERIENCE ===== */
+#experience {
+  background-color: #EAF1FB;
+  color: #112D4E;
+}
+
+#experience > .wrapper {
+  padding: 60px 50px;
+}
+
+#experience > .wrapper > h3 {
+  text-align: center;
+  font-size: 2rem;
+  margin: 0 0 40px 0;
+  font-family: Georgia;
+}
+
+.experience-grid {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.experience-card {
+  background-color: white;
+  border-radius: 14px;
+  padding: 28px 24px;
+  width: 240px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  transition: transform 0.2s;
+}
+
+.experience-card:hover {
+  transform: translateY(-5px);
+}
+
+.experience-icon {
+  font-size: 2.5rem;
+  margin-bottom: 12px;
+}
+.experience-icon img {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+}
+
+.experience-card h5 {
+  margin: 0 0 10px 0;
+  font-size: 1rem;
+  font-family: Georgia;
+  color: #112D4E;
+}
+
+.experience-card p {
+  font-size: 0.88rem;
+  color: #555;
+  line-height: 1.6rem;
+  margin-bottom: 14px;
+}
+
+.experience-card span {
+  display: inline-block;
+  background-color: #DBE2EF;
+  color: #112D4E;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: bold;
+}
+
+#favs {
+  background-color: #E8F0F9;
+  color: #112D4E;
+}
+
+#favs > .wrapper {
+  padding: 60px 50px;
+}
+
+#favs > .wrapper > h3 {
+  text-align: center;
+  font-size: 2rem;
+  margin: 0 0 40px 0;
+  font-family: Georgia;
+}
+
+.favs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 70%;
+  margin: auto;
+  background-color: #9aacd1;
+  border-radius: 10px;
+  padding: 24px 28px;
+}
+
+.favs-list > div {
+  font-size: 1rem;
+  line-height: 1.9rem;
+}
+
+/* ===== PROJECTS ===== */
+#projects {
+  background-color: #111520;
+  color: #ffffff;
+}
+
+#projects > .wrapper {
+  padding: 60px 50px;
+}
+
+#projects > .wrapper > h3 {
+  text-align: center;
+  font-size: 2rem;
+  margin: 0 0 40px 0;
+  font-family: Georgia;
+  font-style: white;
+}
+
+.projects-grid {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.project-card {
+  background-color: white;
+  border-radius: 12px;
+  padding: 28px 24px;
+  width: 280px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  border-left: 4px solid #3F72AF;
+  transition: transform 0.2s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+}
+
+.project-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.project-icon {
+  font-size: 1.6rem;
+}
+
+.project-card h5 {
+  margin: 0;
+  font-size: 1rem;
+  font-family: Georgia;
+  color: #112D4E;
+}
+
+.project-card p {
+  font-size: 0.88rem;
+  color: #555;
+  margin: 0 0 14px 0;
+}
+
+.project-tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.tag {
+  background-color: #DBE2EF;
+  color: #112D4E;
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background-color: #080D14;
+  color: #aac4e8;
+  text-align: center;
+  padding: 24px;
+  font-size: 0.9rem;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+
+  .wrapper {
+    padding: 20px;
+  }
+
+  /* Navbar */
+  nav > .wrapper {
+    flex-direction: column;
+    gap: 12px;
+    padding: 14px 20px;
+  }
+
+  .menu {
+    width: 100%;
+  }
+
+  .menu > ul {
+    gap: 14px;
+    flex-wrap: wrap;
+    justify-content: center;
+    font-size: 14px;
+  }
+
+  /* Hero */
+  .header-jumbotron > h5 {
+    font-size: 2rem;
+    line-height: 2.5rem;
+  }
+
+  /* About Me */
+  #about-me > .wrapper > div {
+    flex-direction: column;
+    width: 100%;
+    text-align: center;
+  }
+
+  #about-me > .wrapper > div > .foto {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  #about-me > .wrapper > div > .desc {
+    width: 100%;
+    margin: 0;
+  }
+
+  /* Achievements */
+  .achievements-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .achievement-card {
+    width: 80%;
+  }
+
+  /* Favs */
+  .favs-list {
+    width: 100%;
+  }
+
+  /* Gallery */
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Projects */
+  .project-card {
+    width: 100%;
+  }
+
+  /* Cards (music, movie) */
+  .card-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 80%;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .header-jumbotron > h5 {
+    font-size: 1.5rem;
+    line-height: 2rem;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .menu > ul {
+    gap: 10px;
+    font-size: 13px;
+  }
+}
+</style>
+
+  </head>
+</head>
+<body>
+  <nav>
+    <div class="wrapper">
+        <div class="logo">👻</div>
+        <div class="menu">
+          <ul>
+            <li><a href="#about-me">About Me</a></li>
+            <li><a href="#achievements">Achievement</a></li>
+            <li><a href="#favs">Fav Things</a></li>
+            <li><a href="#projects">Project</a></li>
+        </ul>
+        </div>
+    </div>
+  </nav>
+
+  <!--hero / jumbotron-->
+  <header>
+    <div class="header-opacity"></div>
+    <div class="header-jumbotron">
+         <h5>My Portfolio<br/> Website</h5>
+        <p>Shanice AL</p>
+        <a href="" class=" button button-xl">About Me</a>
+    </div>
+  </header>
+
+  <!--About Me-->
+
+  <section id="about-me">
+    <div class="wrapper">
+        <h4>About Me</h4>
+    <div>
+      <div class="foto"><img src="me.jpeg" /></div>
+      <div class="desc">
+        <p><i>🖤</i> <strong>NAME:</strong> Shanice Aurelia Lee</p>
+                <p><i>🎂</i> <strong>BIRTHDAY:</strong> 9 July 2010</p>
+                <p><i>🏫️</i> <strong>SCHOOL:</strong> SMA Wardaya</p>
+                <p><i>📅</i> <strong>AGE:</strong> 15 years old</p>
+                <p><i>📍</i> <strong>WHERE:</strong> Indonesia, West Jakarta</p>
+                <p><i>📖</i> <strong>HOBBY:</strong> read novel & manhwa, watching C-dramas and crafting</p>
+        </div>
+      </div>
+    </div>
+    </div>
+  </section>
+
+<!-- ACHIEVEMENTS (revised) -->
+<section id="achievements">
+  <div class="wrapper">
+    <h3>🏆 My Achievements 🏆</h3>
+    <div class="achievements-grid">
+      <div class="achievement-card">
+        <span class="medal">🥉</span>
+        <p>Bronze Medalist of FMC</p>
+        <small>Surya Institute, 2024</small>
+      </div>
+      <div class="achievement-card">
+        <span class="medal">🥈</span>
+        <p>Silver Medalist of Singapore Math Challenge</p>
+        <small>2025</small>
+      </div>
+      <div class="achievement-card">
+        <span class="medal">🥈</span>
+        <p>Silver Medalist of KOMPASS 8</p>
+        <small>2025</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="wrapper">
+    <h3>✨ My Experiences ✨</h3>
+
+    <div class="experience-grid">
+
+      <div class="experience-card">
+        <div class="experience-icon"><img src="data:image/jpeg;base64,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" /></div>
+        <h5>Internship at Syngenta</h5>
+        <p>Participated in an internship program and gained experience in teamwork, communication, and professional working environments.</p>
+        <span>Internship Experience</span>
+      </div>
+
+      <div class="experience-card">
+        <div class="experience-icon"><img src="https://upload.wikimedia.org/wikipedia/en/3/39/Leo_clubs_logo.svg" /></div>
+        <h5>LEO Club</h5>
+        <p>Active member involved in social activities, teamwork projects, and leadership development programs.</p>
+        <span>Still Active</span>
+      </div>
+
+      <div class="experience-card">
+        <div class="experience-icon"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgs8_VY0XYjT3-pQM5225lnk-ChKAV0A2EBA&s"/></div>
+        <h5>DOFE</h5>
+        <p>Participating in activities that build skills, physical endurance, volunteering, and personal growth.</p>
+        <span>Still Active</span>
+      </div>
+
+      <div class="experience-card">
+        <div class="experience-icon">🎨</div>
+        <h5>Digital Art Club</h5>
+        <p>Joined the Digital Art Club during junior high school and developed creativity through digital illustration and art projects.</p>
+        <span>Junior High School</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FAVOURITE MUSIC & MOVIE -->
+<section id="favs">
+  <div class="wrapper">
+    <h3>🎵 My Favourites</h3>
+    <div class="favs-list">
+      <div><i>🎸</i> <strong>MUSIC ARTISTS</strong><br>Wang Heye(王赫野), Wang Sulong(汪苏泷), Liu Yuning(刘宇宁), Ma Boqian (马伯骞), Michael Jackson, One Direction</div>
+      <div><i>🎬</i> <strong>FAVOURITE MOVIES, C-DRAMAS, ANIME</strong><br>The Prisoner of Beauty, A Beautiful Mind, Live Is Beautiful, Hidden Love, How to Make Millions Before Grandma Dies, Tokyo Revenger, School Babysitters
+ </div>
+      <div><i>📚</i> <strong>FAVOURITE BOOKS</strong><br>"And Then There Were None" (Agatha Christie), "Percy Jackson Series"(Rick Riordan), "The Murder of Roger Ackroyd" (Agatha Christie), "The Secrets of the Immortal Nicholas Flamel" (Michael Scott)</div>
+      <div><i></i> <strong>FAVORITE MANHWA</strong><br>Who Made Me a Princess, Your Throne, The Tyrant Wants to Be Good, Omniscient Reader, Trauma Center, Return Of The Mount Hua Sect, Born From Death, Not Your Typical Reincanation Story</div>
+    </div>
+  </div>
+</section>
+
+
+<!-- MY PROJECTS -->
+<section id="projects">
+  <div class="wrapper">
+    <h3>💻 My Projects</h3>
+    <div class="projects-grid">
+      <div class="project-card">
+        <div class="project-header">
+          <span class="project-icon">🌐</span>
+          <h5>Portfolio Website</h5>
+        </div>
+        <p>My personal portfolio built with HTML & CSS.</p>
+        <div class="project-tags">
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-header">
+          <span class="project-icon">📋</span>
+          <h5>Hand Wrist Rest</h5>
+        </div>
+        <p>This hand wrist rest product is designed to provide comfort and support for the wrist while using a laptop or keyboard. With an ergonomic design inspired by Minerva, it helps reduce strain, improves hand positioning for better comfort, and supports long hours of studying or working. Besides being functional, the wrist rest also has a simple and attractive appearance, making it suitable for everyday use.</p>
+        <div class="project-tags">
+          <span class="tag">POE</span>
+        </div>
+      </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>Made with 🖤 by Shanice Aurelia Lee · 2026</p>
+</footer>
+</body>
+</html>
